@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "smortest",
+  "version": "1.0.0",
+  "description": "See what to do first, find the message behind a task, and add, finish or note tasks on your Smortest list.",
+  "author": {
+    "name": "Smortest",
+    "email": "hello@smortest.com",
+    "url": "https://smortest.com"
+  },
+  "homepage": "https://smortest.com",
+  "keywords": [
+    "to-do list",
+    "tasks",
+    "productivity",
+    "reminders"
+  ],
+  "extensions": {
+    "ai.capy": {
+      "displayName": "Smortest",
+      "icon": "icon.png",
+      "recipes": {
+        "smortest": {
+          "auth": {
+            "registration": "discover"
+          },
+          "connection": "member"
+        }
+      }
+    }
+  }
+}
